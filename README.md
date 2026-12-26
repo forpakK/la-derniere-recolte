@@ -7,6 +7,9 @@ Un jeu de ferme idle, sombre et néon, très difficile. Le soleil s'est éteint,
 - 10 zones, 120 cultures, 10 grands boss, 5 fins
 - Un événement toutes les deux minutes, une attaque toutes les 10 minutes
 - Pêche, mine, forge, cuisine, village, donjons
+- Basile, un marchand louche dont certains articles sont faux, et son casino (Lueur du jeu seulement, jamais d'argent réel)
+- 23 tenues et lanternes à gagner, 8 codes secrets, une carte de score pour Discord
+- La Nuit sans fin : un mode infini, avec un record à battre entre amis
 - Des contrats chaque jour et chaque semaine, 8 défis à médailles
 - 20 bêtes à élever, et une qui te suit partout
 - Les golems gardent la ferme quand tu n'es pas là
