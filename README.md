@@ -7,6 +7,7 @@ Un jeu de ferme idle, sombre et néon, très difficile. Le soleil s'est éteint,
 - 10 zones, 120 cultures, 10 grands boss, 5 fins
 - Un événement toutes les deux minutes, une attaque toutes les 10 minutes
 - Pêche, mine, forge, cuisine, village, donjons
+- Des contrats chaque jour et chaque semaine, 8 défis à médailles
 - 20 bêtes à élever, et une qui te suit partout
 - Les golems gardent la ferme quand tu n'es pas là
 
